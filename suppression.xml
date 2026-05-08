@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suppressions xmlns="https://jeremylong.github.io/DependencyCheck/dependency-suppression.1.3.xsd">
+
+    <!--
+        This file suppresses known false positives from the OWASP Dependency-Check scan.
+
+        Workflow: when a CVE finding is reviewed and confirmed to not apply to this
+        deployment, add a suppression entry here with a documented rationale.
+
+        Template (copy, uncomment, and adapt):
+
+        <suppress until="2026-12-31Z">
+            <notes>CVE-XXXX-YYYY: Brief reason why this does not apply.
+            Reviewed by: [name] on [date]</notes>
+            <packageUrl regex="true">^pkg:maven/com\.example/artifact@.*$</packageUrl>
+            <cve>CVE-XXXX-YYYY</cve>
+        </suppress>
+    -->
+
+    <!--
+        Example: H2 console JNDI attack vector (CVE-2022-45868)
+        The H2 web console is enabled in development only (application.yml).
+        In any production or shared environment, disable it by setting:
+          spring.h2.console.enabled=false
+
+        Uncomment to suppress this finding after review:
+
+        <suppress until="2026-12-31Z">
+            <notes>CVE-2022-45868: H2 console JNDI injection.
+            The H2 console is disabled in production via spring.h2.console.enabled=false.
+            Dev-only risk; acceptable for this project.</notes>
+            <packageUrl regex="true">^pkg:maven/com\.h2database/h2@.*$</packageUrl>
+            <cve>CVE-2022-45868</cve>
+        </suppress>
+    -->
+
+</suppressions>

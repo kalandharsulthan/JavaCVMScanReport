@@ -1,0 +1,35 @@
+# Maven build output
+target/
+!target/.gitkeep
+
+# OWASP DC database — large (~700MB), auto-downloaded; never commit
+.owasp/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.class
+
+# Spring Boot artifacts
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets — NEVER commit the NVD API key
+.env
+*.env.local
+.env.*
+
+# Claude Code local settings
+.claude/settings.local.json
